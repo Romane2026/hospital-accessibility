@@ -121,8 +121,3 @@ The main processing steps include data downloading, data loading, distance calcu
 
 The interactive HTML map is published in this repository. The Python source code and original datasets can be provided separately.
 
-## Author and academic context
-
-Project developed as part of the course **Data Interoperability and Semantics**, practical work on the reuse of open data.
-
-Topic: **Reuse of open data – Healthcare accessibility in France**.
